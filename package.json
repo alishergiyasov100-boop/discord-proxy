@@ -1,0 +1,6 @@
+{
+  "name": "discord-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stateless Discord REST proxy on Vercel Edge Functions"
+}
